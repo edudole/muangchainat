@@ -1,0 +1,25 @@
+LP360 FAST V5.1 — Chainat
+Date: 2026-12-22
+
+PASS 13 configured websites: 1 district, 11 tambol/center, 1 library
+PASS 11 numbered user iframe pages (user/1.html through user/11.html)
+PASS 25 distinct Google Apps Script /exec URLs match Excel; no Lopburi deployment URLs
+PASS MAIN_EXEC_URL = Excel E; Student Profile and numbered User EXEC_URL = Excel F
+PASS Static SEO_TITLE and Open Graph titles match Excel (24 pages)
+PASS Site/endpoint detection from host root and GitHub Pages project subpath
+PASS User iframe selects correct Excel URL for all 11 numbers
+PASS Cache prefixes unique across 13 sites
+PASS 343 HTML files checked: no missing local JS/CSS references
+PASS Node syntax checks across 148 distinct JS/MJS files
+PASS Original JS/CSS/GS retained byte-for-byte except central sites-config.js
+PASS tools/build-public-home.mjs --check: 13/13
+PASS Mock public API snapshot build: 13/13; correct endpoint and site key
+PASS Library is no longer excluded by GitHub Pages workflow
+
+Notes:
+- User11 is group teacher ("teacher") as specified in the Excel.
+- The root CNAME was removed because no Chainat custom domain was specified.
+- Library Student Profile and additional auxiliary iframe URLs remain blank where not provided.
+- Data and menus loaded from the real Apps Script/Google Sheets remain subject to their configuration.
+- No live Apps Script requests, browser rendering or GitHub Pages deployment performed.
+- Mock data was used only in a separate temporary directory, not in this ZIP.
