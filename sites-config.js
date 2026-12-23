@@ -158,13 +158,13 @@
       STUDENT_PROFILE_EXEC_URL: "https://script.google.com/macros/s/AKfycbx4NSIup_P6IkMCAfqWVC2Th3LG2ELqKot8xWyj_zboDBODIq5cUeG2ME6G9j7-TCBXkw/exec",
       CACHE_PREFIX: "LP360:TAMBOL:CHAINAT-HATTHASAO:",
     }),
-    "teacher": Object.freeze({
+    "educationspecial": Object.freeze({
       SITE_TYPE: "TAMBOL",
-      SEO_TITLE: "กลุ่มครูผู้ช่วย",
-      SEO_DESCRIPTION: "กลุ่มครูผู้ช่วย",
+      SEO_TITLE: "ครูผู้สอนคนพิการ",
+      SEO_DESCRIPTION: "ครูผู้สอนคนพิการ",
       MAIN_EXEC_URL: "https://script.google.com/macros/s/AKfycbzoIeQgrUIr9jjm1tuwnPyRm8iN53tWtmI8FD62LmhuoG6jxDV134EDAPQ7kAhdFJgf/exec",
       STUDENT_PROFILE_EXEC_URL: "https://script.google.com/macros/s/AKfycbzUxDgpItjRiQPb8QeWfuXH1pW8kgJmP-i77Rs7kn7WlF7ZlwAigeDTvEbwY7Mkr5MrYw/exec",
-      CACHE_PREFIX: "LP360:TAMBOL:CHAINAT-TEACHER:",
+      CACHE_PREFIX: "LP360:TAMBOL:CHAINAT-educationspecial:",
     }),
     "library": Object.freeze({
       SITE_TYPE: "LIBRARY",
