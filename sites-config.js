@@ -64,8 +64,8 @@
     }),
     "11": Object.freeze({
       EXEC_URL: "https://script.google.com/macros/s/AKfycbzUxDgpItjRiQPb8QeWfuXH1pW8kgJmP-i77Rs7kn7WlF7ZlwAigeDTvEbwY7Mkr5MrYw/exec",
-      SEO_TITLE: "กลุ่มครูผู้ช่วย",
-      SEO_DESCRIPTION: "กลุ่มครูผู้ช่วย",
+      SEO_TITLE: "ครูผู้สอนคนพิการ",
+      SEO_DESCRIPTION: "ครูผู้สอนคนพิการ",
     }),
   });
 
